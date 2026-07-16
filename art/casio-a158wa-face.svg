@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 502">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#5a83a8"/>
+      <stop offset="0.45" stop-color="#41678c"/>
+      <stop offset="1" stop-color="#28425e"/>
+    </linearGradient>
+    <linearGradient id="lcdGrad" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#b4b8a9"/>
+      <stop offset="0.18" stop-color="#c6cabb"/>
+      <stop offset="0.85" stop-color="#c6cabb"/>
+      <stop offset="1" stop-color="#b4b8a9"/>
+    </linearGradient>
+    <linearGradient id="wrGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33608e"/>
+      <stop offset="1" stop-color="#264a70"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.3" cy="0.12" r="1.1">
+      <stop offset="0" stop-color="#161b26"/>
+      <stop offset="0.6" stop-color="#0a0d13"/>
+      <stop offset="1" stop-color="#06080c"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.72">
+      <stop offset="0" stop-color="#7fe3c8" stop-opacity="0.95"/>
+      <stop offset="0.75" stop-color="#7fe3c8" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#7fe3c8" stop-opacity="0.45"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#fbfbfb"/>
+      <stop offset="0.3" stop-color="#d9dadc"/>
+      <stop offset="0.55" stop-color="#a8abaf"/>
+      <stop offset="0.8" stop-color="#cfd1d4"/>
+      <stop offset="1" stop-color="#8e9195"/>
+    </linearGradient>
+  </defs><rect x="0" y="0" width="410" height="502" fill="url(#sheen)"/>
+<rect x="13" y="13" width="384" height="476" rx="58"
+    fill="none" stroke="url(#ringGrad)" stroke-width="11"/>
+<rect x="19.5" y="19.5" width="371" height="463" rx="52"
+    fill="none" stroke="#0d1420" stroke-width="2" opacity="0.8"/>
+<text x="64" y="53" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="30" font-weight="800"
+    letter-spacing="0.5" fill="#e9eae8">CASIO</text>
+<text x="352" y="51" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="800"
+    letter-spacing="1.6" text-anchor="end" fill="#cda43c">ALARM CHRONO</text>
+<rect x="36" y="63" width="338" height="2.4" fill="#e9eae8" opacity="0.95"/>
+<rect x="56" y="76" width="26" height="9" fill="#7c2230"/>
+<text x="92" y="85" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700"
+      letter-spacing="1.1" text-anchor="start" fill="#e9eae8">LIGHT/LAP·RESET</text>
+<rect x="56" y="98" width="26" height="9" fill="#7c2230"/>
+<text x="92" y="107" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700"
+      letter-spacing="1.1" text-anchor="start" fill="#e9eae8">MODE</text>
+<text x="352" y="84" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="700"
+    font-style="italic" text-anchor="end" fill="#cda43c">Lithium</text>
+<text x="322" y="107" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13" font-weight="700"
+      letter-spacing="1.1" text-anchor="end" fill="#e9eae8">START·STOP/12·24H</text>
+<rect x="330" y="98" width="26" height="9" fill="#7c2230"/>
+<rect x="30" y="122" width="350" height="244" rx="24"
+    fill="none" stroke="#e9eae8" stroke-width="2.4" opacity="0.92"/>
+<rect x="39" y="131" width="332" height="226" rx="16"
+    fill="url(#lcdGrad)"/>
+<rect x="39" y="131" width="332" height="10" rx="6"
+    fill="#000" opacity="0.10"/>
+<path d="M57,160 a11.5,11.5 0 0 1 0,23 z" fill="#181d1b" opacity="0.9"/>
+<path d="M66,161.5 a10,10 0 0 1 0,20"
+        fill="none" stroke="#181d1b" stroke-width="4" opacity="0.9"/>
+<path d="M74.5,160.3 a11.2,11.2 0 0 1 0,22.4"
+        fill="none" stroke="#181d1b" stroke-width="4" opacity="0.9"/>
+<path d="M83,159.1 a12.4,12.4 0 0 1 0,24.8"
+        fill="none" stroke="#181d1b" stroke-width="4" opacity="0.9"/>
+<path d="M91.5,157.9 a13.6,13.6 0 0 1 0,27.2"
+        fill="none" stroke="#181d1b" stroke-width="4" opacity="0.9"/>
+<g fill="#181d1b" opacity="0.9">
+      <rect x="123.5" y="146" width="5" height="6"/>
+      <path d="M126 151 c-9 0 -12.5 7 -12.5 15 l0 6 -4.5 6 34 0 -4.5 -6 0 -6 c0 -8 -3.5 -15 -12.5 -15 z"
+        fill="none" stroke="#181d1b" stroke-width="4.4" stroke-linejoin="round"/>
+      <circle cx="126" cy="182.5" r="3.4"/>
+    </g>
+<text x="52" y="212" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="800"
+      letter-spacing="1" fill="#181d1b" opacity="0.9">PM</text>
+<path d="M161.10,152.25L165.35,148.00L190.65,148.00L194.90,152.25L190.65,156.50L165.35,156.50ZM191.75,175.10L196.00,179.35L196.00,194.65L191.75,198.90L187.50,194.65L187.50,179.35ZM161.10,195.75L165.35,191.50L190.65,191.50L194.90,195.75L190.65,200.00L165.35,200.00ZM164.25,149.10L168.50,153.35L168.50,168.65L164.25,172.90L160.00,168.65L160.00,153.35ZM161.10,174.00L165.35,169.75L174.35,169.75L178.60,174.00L174.35,178.25L165.35,178.25ZM177.40,174.00L181.65,169.75L190.65,169.75L194.90,174.00L190.65,178.25L181.65,178.25Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M191.75,149.10L196.00,153.35L196.00,168.65L191.75,172.90L187.50,168.65L187.50,153.35ZM164.25,175.10L168.50,179.35L168.50,194.65L164.25,198.90L160.00,194.65L160.00,179.35ZM178.00,149.10L182.25,153.35L182.25,168.65L178.00,172.90L173.75,168.65L173.75,153.35ZM178.00,175.10L182.25,179.35L182.25,194.65L178.00,198.90L173.75,194.65L173.75,179.35ZM167.93,163.53L168.76,165.85L175.17,163.57L174.34,161.25ZM181.66,161.25L180.83,163.57L187.24,165.85L188.07,163.53ZM168.76,182.15L167.93,184.47L174.34,186.75L175.17,184.43ZM180.83,184.43L181.66,186.75L188.07,184.47L187.24,182.15Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M237.75,149.10L242.00,153.35L242.00,168.65L237.75,172.90L233.50,168.65L233.50,153.35ZM237.75,175.10L242.00,179.35L242.00,194.65L237.75,198.90L233.50,194.65L233.50,179.35ZM207.10,195.75L211.35,191.50L236.65,191.50L240.90,195.75L236.65,200.00L211.35,200.00ZM210.25,175.10L214.50,179.35L214.50,194.65L210.25,198.90L206.00,194.65L206.00,179.35ZM210.25,149.10L214.50,153.35L214.50,168.65L210.25,172.90L206.00,168.65L206.00,153.35Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M207.10,152.25L211.35,148.00L236.65,148.00L240.90,152.25L236.65,156.50L211.35,156.50ZM207.10,174.00L211.35,169.75L220.35,169.75L224.60,174.00L220.35,178.25L211.35,178.25ZM223.40,174.00L227.65,169.75L236.65,169.75L240.90,174.00L236.65,178.25L227.65,178.25ZM224.00,149.10L228.25,153.35L228.25,168.65L224.00,172.90L219.75,168.65L219.75,153.35ZM224.00,175.10L228.25,179.35L228.25,194.65L224.00,198.90L219.75,194.65L219.75,179.35ZM213.93,163.53L214.76,165.85L221.17,163.57L220.34,161.25ZM227.66,161.25L226.83,163.57L233.24,165.85L234.07,163.53ZM214.76,182.15L213.93,184.47L220.34,186.75L221.17,184.43ZM226.83,184.43L227.66,186.75L234.07,184.47L233.24,182.15Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M289.10,152.25L293.35,148.00L318.65,148.00L322.90,152.25L318.65,156.50L293.35,156.50ZM319.75,149.10L324.00,153.35L324.00,168.65L319.75,172.90L315.50,168.65L315.50,153.35ZM319.75,175.10L324.00,179.35L324.00,194.65L319.75,198.90L315.50,194.65L315.50,179.35ZM289.10,195.75L293.35,191.50L318.65,191.50L322.90,195.75L318.65,200.00L293.35,200.00ZM289.10,174.00L293.35,169.75L318.65,169.75L322.90,174.00L318.65,178.25L293.35,178.25Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M292.25,175.10L296.50,179.35L296.50,194.65L292.25,198.90L288.00,194.65L288.00,179.35ZM292.25,149.10L296.50,153.35L296.50,168.65L292.25,172.90L288.00,168.65L288.00,153.35Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M331.10,152.25L335.35,148.00L360.65,148.00L364.90,152.25L360.65,156.50L335.35,156.50ZM361.75,149.10L366.00,153.35L366.00,168.65L361.75,172.90L357.50,168.65L357.50,153.35ZM361.75,175.10L366.00,179.35L366.00,194.65L361.75,198.90L357.50,194.65L357.50,179.35ZM331.10,195.75L335.35,191.50L360.65,191.50L364.90,195.75L360.65,200.00L335.35,200.00ZM334.25,175.10L338.50,179.35L338.50,194.65L334.25,198.90L330.00,194.65L330.00,179.35ZM334.25,149.10L338.50,153.35L338.50,168.65L334.25,172.90L330.00,168.65L330.00,153.35Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M331.10,174.00L335.35,169.75L360.65,169.75L364.90,174.00L360.65,178.25L335.35,178.25Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M92.00,227.40L99.00,234.40L99.00,270.60L92.00,277.60L85.00,270.60L85.00,234.40ZM92.00,280.40L99.00,287.40L99.00,323.60L92.00,330.60L85.00,323.60L85.00,287.40Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M52.40,233.00L59.40,226.00L90.60,226.00L97.60,233.00L90.60,240.00L59.40,240.00ZM52.40,325.00L59.40,318.00L90.60,318.00L97.60,325.00L90.60,332.00L59.40,332.00ZM58.00,280.40L65.00,287.40L65.00,323.60L58.00,330.60L51.00,323.60L51.00,287.40ZM58.00,227.40L65.00,234.40L65.00,270.60L58.00,277.60L51.00,270.60L51.00,234.40ZM52.40,279.00L59.40,272.00L90.60,272.00L97.60,279.00L90.60,286.00L59.40,286.00Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M109.40,233.00L116.40,226.00L147.60,226.00L154.60,233.00L147.60,240.00L116.40,240.00ZM149.00,227.40L156.00,234.40L156.00,270.60L149.00,277.60L142.00,270.60L142.00,234.40ZM149.00,280.40L156.00,287.40L156.00,323.60L149.00,330.60L142.00,323.60L142.00,287.40ZM109.40,325.00L116.40,318.00L147.60,318.00L154.60,325.00L147.60,332.00L116.40,332.00ZM115.00,280.40L122.00,287.40L122.00,323.60L115.00,330.60L108.00,323.60L108.00,287.40ZM115.00,227.40L122.00,234.40L122.00,270.60L115.00,277.60L108.00,270.60L108.00,234.40Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M109.40,279.00L116.40,272.00L147.60,272.00L154.60,279.00L147.60,286.00L116.40,286.00Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<g fill="#181d1b">
+      <rect x="161.5" y="252" width="13" height="13"/>
+      <rect x="161.5" y="292" width="13" height="13"/>
+    </g>
+<path d="M181.40,233.00L188.40,226.00L219.60,226.00L226.60,233.00L219.60,240.00L188.40,240.00ZM221.00,280.40L228.00,287.40L228.00,323.60L221.00,330.60L214.00,323.60L214.00,287.40ZM181.40,325.00L188.40,318.00L219.60,318.00L226.60,325.00L219.60,332.00L188.40,332.00ZM187.00,227.40L194.00,234.40L194.00,270.60L187.00,277.60L180.00,270.60L180.00,234.40ZM181.40,279.00L188.40,272.00L219.60,272.00L226.60,279.00L219.60,286.00L188.40,286.00Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M221.00,227.40L228.00,234.40L228.00,270.60L221.00,277.60L214.00,270.60L214.00,234.40ZM187.00,280.40L194.00,287.40L194.00,323.60L187.00,330.60L180.00,323.60L180.00,287.40Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M238.40,233.00L245.40,226.00L276.60,226.00L283.60,233.00L276.60,240.00L245.40,240.00ZM278.00,227.40L285.00,234.40L285.00,270.60L278.00,277.60L271.00,270.60L271.00,234.40ZM278.00,280.40L285.00,287.40L285.00,323.60L278.00,330.60L271.00,323.60L271.00,287.40ZM238.40,325.00L245.40,318.00L276.60,318.00L283.60,325.00L276.60,332.00L245.40,332.00ZM244.00,280.40L251.00,287.40L251.00,323.60L244.00,330.60L237.00,323.60L237.00,287.40ZM244.00,227.40L251.00,234.40L251.00,270.60L244.00,277.60L237.00,270.60L237.00,234.40ZM238.40,279.00L245.40,272.00L276.60,272.00L283.60,279.00L276.60,286.00L245.40,286.00Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M294.10,272.50L298.60,268.00L317.40,268.00L321.90,272.50L317.40,277.00L298.60,277.00ZM318.50,301.10L323.00,305.60L323.00,326.40L318.50,330.90L314.00,326.40L314.00,305.60ZM294.10,327.50L298.60,323.00L317.40,323.00L321.90,327.50L317.40,332.00L298.60,332.00ZM297.50,269.10L302.00,273.60L302.00,294.40L297.50,298.90L293.00,294.40L293.00,273.60ZM294.10,300.00L298.60,295.50L317.40,295.50L321.90,300.00L317.40,304.50L298.60,304.50Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M318.50,269.10L323.00,273.60L323.00,294.40L318.50,298.90L314.00,294.40L314.00,273.60ZM297.50,301.10L302.00,305.60L302.00,326.40L297.50,330.90L293.00,326.40L293.00,305.60Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<path d="M329.10,272.50L333.60,268.00L352.40,268.00L356.90,272.50L352.40,277.00L333.60,277.00ZM353.50,269.10L358.00,273.60L358.00,294.40L353.50,298.90L349.00,294.40L349.00,273.60ZM353.50,301.10L358.00,305.60L358.00,326.40L353.50,330.90L349.00,326.40L349.00,305.60ZM329.10,327.50L333.60,323.00L352.40,323.00L356.90,327.50L352.40,332.00L333.60,332.00ZM332.50,301.10L337.00,305.60L337.00,326.40L332.50,330.90L328.00,326.40L328.00,305.60ZM332.50,269.10L337.00,273.60L337.00,294.40L332.50,298.90L328.00,294.40L328.00,273.60Z" fill="#181d1b" stroke="#181d1b" stroke-width="1.6" stroke-linejoin="round"/><path d="M329.10,300.00L333.60,295.50L352.40,295.50L356.90,300.00L352.40,304.50L333.60,304.50Z" fill="#181d1b" stroke="none" opacity="0.055"/>
+<rect x="36" y="384" width="338" height="2.4" fill="#e9eae8" opacity="0.95"/>
+<rect x="58" y="402" width="212" height="40" rx="3" fill="url(#wrGrad)"/>
+<text x="164" y="429" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" font-weight="800"
+    letter-spacing="2.4" text-anchor="middle" fill="#cda43c">WATER RESIST</text>
+<g transform="translate(288,398)">
+    <path d="M14 3 L64 3 L76 15 L74 36 L60 47 L18 47 L4 36 L2 15 Z"
+      fill="#0a0d13" stroke="#9e2832" stroke-width="5" stroke-linejoin="round"/>
+    <text x="39" y="34" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25" font-weight="900" font-style="italic"
+      text-anchor="middle" fill="#9e2832" letter-spacing="0.5">WR</text>
+  </g></svg>

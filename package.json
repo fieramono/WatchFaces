@@ -1,0 +1,22 @@
+{
+  "name": "casio-a158wa-watchface",
+  "version": "1.0.0",
+  "description": "Réplica de la carátula del Casio A158WA-1 para Apple Watch: app watchOS en SwiftUI + arte vectorial en ultra alta resolución",
+  "type": "module",
+  "scripts": {
+    "build": "node art/build.mjs",
+    "preview": "python3 -m http.server 8433"
+  },
+  "keywords": [
+    "casio",
+    "a158wa",
+    "apple-watch",
+    "watchos",
+    "watchface",
+    "svg"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "0.32.6"
+  }
+}
